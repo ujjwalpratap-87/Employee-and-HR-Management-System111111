@@ -1,0 +1,22 @@
+{
+  "name": "employee-and-hr-management-system",
+  "version": "2.0.0",
+  "description": "Enterprise Employee & HR Management System with JSON Server REST APIs, Vanilla JS, and Bootstrap 5",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "server": "node server.js",
+    "json-server": "npx json-server --watch db.json --port 5000",
+    "test": "node test-hrms.js"
+  },
+  "keywords": [
+    "hrms",
+    "employee-management",
+    "json-server",
+    "rest-api",
+    "vanilla-javascript",
+    "bootstrap5"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}

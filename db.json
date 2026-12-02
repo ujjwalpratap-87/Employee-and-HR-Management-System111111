@@ -1,0 +1,464 @@
+{
+  "users": [
+    {
+      "id": "ADM-001",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "name": "System Administrator",
+      "email": "admin@hrms-corp.com",
+      "department": "Operations",
+      "designation": "Super Administrator",
+      "avatar": "AD",
+      "token": "jwt-admin-001"
+    },
+    {
+      "id": "EMP120129",
+      "username": "hr",
+      "password": "hr123",
+      "role": "hr",
+      "name": "Elena Rostova",
+      "email": "elenar@mail.com",
+      "department": "HR & Ops",
+      "designation": "HR Specialist",
+      "avatar": "ER",
+      "token": "jwt-hr-001"
+    },
+    {
+      "id": "EMP120124",
+      "username": "EMP120124",
+      "password": "emp123",
+      "role": "employee",
+      "name": "Hazel Nutt",
+      "email": "hazelnut@mail.com",
+      "department": "Team Projects",
+      "designation": "Lead UIUX Designer",
+      "avatar": "HN",
+      "token": "jwt-emp-EMP120124"
+    },
+    {
+      "id": "EMP120125",
+      "username": "EMP120125",
+      "password": "emp123",
+      "role": "employee",
+      "name": "Simon Cyrene",
+      "email": "simoncyr@mail.com",
+      "department": "Team Projects",
+      "designation": "Sr UIUX Designer",
+      "avatar": "SC",
+      "token": "jwt-emp-EMP120125"
+    },
+    {
+      "id": "EMP120126",
+      "username": "EMP120126",
+      "password": "emp123",
+      "role": "employee",
+      "name": "Aida Bugg",
+      "email": "aidabugg@mail.com",
+      "department": "Team Marketing",
+      "designation": "Jr Graphics Designer",
+      "avatar": "AB",
+      "token": "jwt-emp-EMP120126"
+    },
+    {
+      "id": "EMP120127",
+      "username": "EMP120127",
+      "password": "emp123",
+      "role": "employee",
+      "name": "Jordan Miller",
+      "email": "jordanm@mail.com",
+      "department": "Engineering",
+      "designation": "Full Stack Developer",
+      "avatar": "JM",
+      "token": "jwt-emp-EMP120127"
+    },
+    {
+      "id": "EMP120128",
+      "username": "EMP120128",
+      "password": "emp123",
+      "role": "employee",
+      "name": "Marcus Vance",
+      "email": "marcusv@mail.com",
+      "department": "Engineering",
+      "designation": "DevOps Engineer",
+      "avatar": "MV",
+      "token": "jwt-emp-EMP120128"
+    },
+    {
+      "id": "EMP120130",
+      "username": "EMP120130",
+      "password": "ups123",
+      "role": "employee",
+      "name": "Ujjwal Pratap Singh",
+      "email": "us420372@gmail.com",
+      "department": "HR & Ops",
+      "designation": "demo2",
+      "avatar": "UP",
+      "token": "jwt-emp-EMP120130"
+    },
+    {
+      "id": "EMP352689",
+      "username": "EMP352689",
+      "password": "vansh@123",
+      "role": "employee",
+      "name": "vansh",
+      "email": "v@gmail.com",
+      "department": "Engineering",
+      "designation": "demo3",
+      "avatar": "V",
+      "token": "jwt-emp-EMP352689"
+    }
+  ],
+  "employees": [
+    {
+      "id": "EMP352689",
+      "name": "vansh",
+      "email": "v@gmail.com",
+      "phone": "+910000000000",
+      "department": "Engineering",
+      "designation": "demo3",
+      "joiningDate": "2026-11-30",
+      "basicSalary": 500,
+      "status": "Part-time",
+      "password": "vansh@123",
+      "leaveBalance": {
+        "annual": 18,
+        "sick": 10,
+        "casual": 6
+      }
+    },
+    {
+      "id": "EMP120130",
+      "name": "Ujjwal Pratap Singh",
+      "email": "us420372@gmail.com",
+      "phone": "+919118415972",
+      "department": "HR & Ops",
+      "designation": "demo2",
+      "joiningDate": "2026-11-27",
+      "basicSalary": 3500,
+      "status": "Full-time",
+      "password": "ups123",
+      "leaveBalance": {
+        "annual": 18,
+        "sick": 10,
+        "casual": 6
+      }
+    },
+    {
+      "id": "EMP120124",
+      "name": "Hazel Nutt",
+      "email": "hazelnut@mail.com",
+      "phone": "+1 (555) 234-5678",
+      "department": "Team Projects",
+      "designation": "Lead UIUX Designer",
+      "joiningDate": "2023-01-12",
+      "basicSalary": 3480,
+      "status": "Full-time",
+      "password": "emp123",
+      "leaveBalance": {
+        "annual": 14,
+        "sick": 8,
+        "casual": 5
+      }
+    },
+    {
+      "id": "EMP120125",
+      "name": "Simon Cyrene",
+      "email": "simoncyr@mail.com",
+      "phone": "+1 (555) 345-6789",
+      "department": "Team Projects",
+      "designation": "Sr UIUX Designer",
+      "joiningDate": "2023-03-15",
+      "basicSalary": 3120,
+      "status": "Full-time",
+      "password": "emp123",
+      "leaveBalance": {
+        "annual": 16,
+        "sick": 9,
+        "casual": 6
+      }
+    },
+    {
+      "id": "EMP120126",
+      "name": "Aida Bugg",
+      "email": "aidabugg@mail.com",
+      "phone": "+1 (555) 456-7890",
+      "department": "Team Marketing",
+      "designation": "Jr Graphics Designer",
+      "joiningDate": "2023-06-01",
+      "basicSalary": 2800,
+      "status": "Freelance",
+      "password": "emp123",
+      "leaveBalance": {
+        "annual": 12,
+        "sick": 10,
+        "casual": 4
+      }
+    },
+    {
+      "id": "EMP120127",
+      "name": "Jordan Miller",
+      "email": "jordanm@mail.com",
+      "phone": "+1 (555) 567-8901",
+      "department": "Engineering",
+      "designation": "Full Stack Developer",
+      "joiningDate": "2022-11-20",
+      "basicSalary": 3900,
+      "status": "Full-time",
+      "password": "emp123",
+      "leaveBalance": {
+        "annual": 15,
+        "sick": 7,
+        "casual": 5
+      }
+    },
+    {
+      "id": "EMP120128",
+      "name": "Marcus Vance",
+      "email": "marcusv@mail.com",
+      "phone": "+1 (555) 678-9012",
+      "department": "Engineering",
+      "designation": "DevOps Engineer",
+      "joiningDate": "2023-02-10",
+      "basicSalary": 3650,
+      "status": "Full-time",
+      "password": "emp123",
+      "leaveBalance": {
+        "annual": 13,
+        "sick": 8,
+        "casual": 5
+      }
+    },
+    {
+      "id": "EMP120129",
+      "name": "Elena Rostova",
+      "email": "elenar@mail.com",
+      "phone": "+1 (555) 789-0123",
+      "department": "HR & Ops",
+      "designation": "HR Specialist",
+      "joiningDate": "2022-08-14",
+      "basicSalary": 3200,
+      "status": "Full-time",
+      "password": "emp123",
+      "leaveBalance": {
+        "annual": 17,
+        "sick": 10,
+        "casual": 6
+      }
+    }
+  ],
+  "attendance": [
+    {
+      "id": "ATT-1001",
+      "employeeId": "EMP120124",
+      "employeeName": "Hazel Nutt",
+      "date": "2026-11-27",
+      "status": "Present",
+      "checkIn": "09:02",
+      "checkOut": "17:30",
+      "hours": 8.47
+    },
+    {
+      "id": "ATT-1002",
+      "employeeId": "EMP120125",
+      "employeeName": "Simon Cyrene",
+      "date": "2026-11-27",
+      "status": "Present",
+      "checkIn": "09:14",
+      "checkOut": "18:00",
+      "hours": 8.77
+    },
+    {
+      "id": "ATT-1003",
+      "employeeId": "EMP120126",
+      "employeeName": "Aida Bugg",
+      "date": "2026-11-27",
+      "status": "Late",
+      "checkIn": "09:45",
+      "checkOut": "17:15",
+      "hours": 7.5
+    },
+    {
+      "id": "ATT-1004",
+      "employeeId": "EMP120127",
+      "employeeName": "Jordan Miller",
+      "date": "2026-11-27",
+      "status": "Present",
+      "checkIn": "08:55",
+      "checkOut": "17:45",
+      "hours": 8.83
+    },
+    {
+      "id": "ATT-1005",
+      "employeeId": "EMP120128",
+      "employeeName": "Marcus Vance",
+      "date": "2026-11-27",
+      "status": "Absent",
+      "checkIn": "--:--",
+      "checkOut": "--:--",
+      "hours": 0
+    },
+    {
+      "id": "ATT-1006",
+      "employeeId": "EMP120129",
+      "employeeName": "Elena Rostova",
+      "date": "2026-11-27",
+      "status": "Present",
+      "checkIn": "09:00",
+      "checkOut": "17:30",
+      "hours": 8.5
+    }
+  ],
+  "leaves": [
+    {
+      "id": "LV-8821",
+      "employeeId": "EMP120124",
+      "employeeName": "Hazel Nutt",
+      "leaveType": "Annual Leave",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-08",
+      "days": 4,
+      "reason": "Annual family vacation trip",
+      "status": "Pending",
+      "rejectionReason": "",
+      "appliedDate": "2026-11-24"
+    },
+    {
+      "id": "LV-8822",
+      "employeeId": "EMP120126",
+      "employeeName": "Aida Bugg",
+      "leaveType": "Sick Leave",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-20",
+      "days": 1,
+      "reason": "Doctor checkup & dental treatment",
+      "status": "Approved",
+      "rejectionReason": "",
+      "appliedDate": "2026-11-19"
+    },
+    {
+      "id": "LV-8823",
+      "employeeId": "EMP120128",
+      "employeeName": "Marcus Vance",
+      "leaveType": "Casual Leave",
+      "startDate": "2026-11-12",
+      "endDate": "2026-11-13",
+      "days": 2,
+      "reason": "Personal home relocation work",
+      "status": "Rejected",
+      "rejectionReason": "Critical cloud infrastructure release scheduled during this sprint",
+      "appliedDate": "2026-11-10"
+    }
+  ],
+  "payroll": [
+    {
+      "id": "PAY-202610-EMP120124",
+      "employeeId": "EMP120124",
+      "employeeName": "Hazel Nutt",
+      "designation": "Lead UIUX Designer",
+      "department": "Team Projects",
+      "monthYear": "October 2026",
+      "basicSalary": 3480,
+      "hra": 1392,
+      "specialAllowance": 696,
+      "grossSalary": 5568,
+      "pfDeduction": 417.6,
+      "taxDeduction": 348,
+      "totalDeductions": 765.6,
+      "netSalary": 4802.4,
+      "status": "Disbursed"
+    },
+    {
+      "id": "PAY-202610-EMP120125",
+      "employeeId": "EMP120125",
+      "employeeName": "Simon Cyrene",
+      "designation": "Sr UIUX Designer",
+      "department": "Team Projects",
+      "monthYear": "October 2026",
+      "basicSalary": 3120,
+      "hra": 1248,
+      "specialAllowance": 624,
+      "grossSalary": 4992,
+      "pfDeduction": 374.4,
+      "taxDeduction": 312,
+      "totalDeductions": 686.4,
+      "netSalary": 4305.6,
+      "status": "Disbursed"
+    },
+    {
+      "id": "PAY-202610-EMP120126",
+      "employeeId": "EMP120126",
+      "employeeName": "Aida Bugg",
+      "designation": "Jr Graphics Designer",
+      "department": "Team Marketing",
+      "monthYear": "October 2026",
+      "basicSalary": 2800,
+      "hra": 1120,
+      "specialAllowance": 560,
+      "grossSalary": 4480,
+      "pfDeduction": 336,
+      "taxDeduction": 280,
+      "totalDeductions": 616,
+      "netSalary": 3864,
+      "status": "Disbursed"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "FB-101",
+      "employeeId": "EMP120124",
+      "employeeName": "Hazel Nutt",
+      "category": "Workplace Culture",
+      "rating": 5,
+      "message": "Collaborative and supportive team environment. Cross-functional sprints run very smoothly.",
+      "date": "2026-11-22",
+      "status": "Reviewed"
+    },
+    {
+      "id": "FB-102",
+      "employeeId": "EMP120127",
+      "employeeName": "Jordan Miller",
+      "category": "Facilities & Tools",
+      "rating": 4,
+      "message": "Requesting additional dual 4K monitor arms for dev workstations in Room 3B.",
+      "date": "2026-11-20",
+      "status": "Actioned"
+    },
+    {
+      "id": "FB-103",
+      "employeeId": "EMP120126",
+      "employeeName": "Aida Bugg",
+      "category": "Learning & Growth",
+      "rating": 5,
+      "message": "The recent design systems workshop was immensely useful for our marketing materials.",
+      "date": "2026-11-18",
+      "status": "New"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "CMP-1001",
+      "employeeId": "EMP120127",
+      "employeeName": "Jordan Miller",
+      "category": "IT & Access",
+      "priority": "High",
+      "subject": "VPN gateway disconnect during remote shifts",
+      "description": "Encountered frequent timeout drops when synchronizing code with the internal Git server.",
+      "date": "2026-11-21",
+      "status": "In Progress",
+      "resolutionNote": "Network team is updating server SSL certificates and load balancing."
+    },
+    {
+      "id": "CMP-1002",
+      "employeeId": "EMP120126",
+      "employeeName": "Aida Bugg",
+      "category": "Payroll & Allowance",
+      "priority": "Medium",
+      "subject": "Weekend sprint overtime allowance verification",
+      "description": "Weekend launch hours for the Q3 campaign were missing in the preliminary payslip.",
+      "date": "2026-11-15",
+      "status": "Resolved",
+      "resolutionNote": "Timesheet reconciled with manager; overtime adjustment disbursed in October payroll."
+    }
+  ]
+}
